@@ -1,4 +1,4 @@
-
+ 
 > [!IMPORTANT]
 > Все исполняемые и системные файлы в папке [`bin`](./bin) и скрипты [`lua`](./lua) взяты из [zapret-win-bundle/zapret-winws](https://github.com/bol-van/zapret-win-bundle/tree/master/zapret-winws) и [zapret2/releases](https://github.com/bol-van/zapret2/releases). Вы можете это проверить с помощью хэшей/контрольных сумм.
 >
